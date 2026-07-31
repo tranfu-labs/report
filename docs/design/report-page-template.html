@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>研究报告页面模板</title>
+  <link rel="stylesheet" href="report-design-tokens.css">
+</head>
+<body>
+  <div class="disclaimer">本系统仅作投研观察，不构成投资建议。</div>
+  <div class="mobile-nav">
+    <strong>研究报告</strong>
+    <select id="mobile-section" aria-label="跳转章节">
+      <option value="#summary">核心结论</option>
+      <option value="#evidence">结构证据</option>
+      <option value="#full-report">完整报告</option>
+    </select>
+  </div>
+
+  <div class="page-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top">
+        <span class="brand-kicker">TRANFU RESEARCH</span>
+        <span class="brand-name">研究报告<br>页面模板</span>
+      </a>
+      <nav aria-label="报告章节">
+        <div class="nav-group">
+          <p class="nav-label">快速阅读</p>
+          <a href="#summary">核心结论</a>
+          <a href="#evidence">结构证据</a>
+        </div>
+        <div class="nav-group">
+          <p class="nav-label">基础底稿</p>
+          <a href="#full-report">完整报告</a>
+        </div>
+      </nav>
+      <p class="sidebar-note">数据区间：[待填]<br>统计口径：[待填]<br>基准：[待填]</p>
+    </aside>
+
+    <main id="top">
+      <header class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow">[时间范围] · [研究对象] · [报告定位]</p>
+          <h1>[研究报告标题]</h1>
+          <p class="dek">用一至两句话说明报告研究什么、为什么重要，以及明确不回答什么。</p>
+          <div class="hero-meta">
+            <span><strong>覆盖：</strong>[范围]</span>
+            <span><strong>样本：</strong>[样本]</span>
+            <span><strong>口径：</strong>[核心口径]</span>
+            <span><strong>更新：</strong>YYYY-MM-DD</span>
+          </div>
+          <div class="hero-rule"></div>
+        </div>
+      </header>
+
+      <section class="section" id="summary">
+        <div class="section-inner">
+          <div class="section-head">
+            <div><span class="section-index">01 / EXECUTIVE VIEW</span><h2>用一句结论说明这一节</h2></div>
+            <p class="section-desc">说明这组指标能够回答什么，以及不能据此推出什么。</p>
+          </div>
+
+          <div class="metric-strip">
+            <div class="metric"><span class="metric-value">待填</span><span class="metric-label">指标名称</span><span class="metric-note">单位、分母、样本数和截止日期。</span></div>
+            <div class="metric"><span class="metric-value">待填</span><span class="metric-label">指标名称</span><span class="metric-note">不得用示意数字冒充真实数据。</span></div>
+            <div class="metric"><span class="metric-value">待填</span><span class="metric-label">指标名称</span><span class="metric-note">说明是否经过计算。</span></div>
+            <div class="metric"><span class="metric-value">待填</span><span class="metric-label">数据缺口</span><span class="metric-note">无法获取时直接显示缺失状态。</span></div>
+          </div>
+
+          <div class="quote-panel">[一句话核心结论。必须与后文证据一致，不写成投资建议。]</div>
+          <div class="evidence-legend" aria-label="证据等级">
+            <span class="tag fact">已验证事实</span>
+            <span class="tag link">较强关联</span>
+            <span class="tag infer">合理推断</span>
+            <span class="tag missing">数据不足</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="evidence">
+        <div class="section-inner">
+          <div class="section-head">
+            <div><span class="section-index">02 / EVIDENCE</span><h2>用比较关系呈现结构证据</h2></div>
+            <p class="section-desc">图表标题写测量对象，图注写来源、区间、口径、计算状态和限制。</p>
+          </div>
+
+          <div class="chart-grid">
+            <figure class="chart-shell">
+              <div class="chart-toolbar"><span class="chart-title">示例：横截面对比</span><span class="tag missing">模板数据</span></div>
+              <div class="chart-media">
+                <div class="sample-bars" aria-label="模板条形图，数值待替换">
+                  <div class="sample-bar"><span>类别A</span><div class="sample-track"><span class="sample-fill positive" style="width:38%"></span></div><span class="numeric">待填</span></div>
+                  <div class="sample-bar"><span>类别B</span><div class="sample-track"><span class="sample-fill negative" style="width:24%"></span></div><span class="numeric">待填</span></div>
+                  <div class="sample-bar"><span>类别C</span><div class="sample-track"><span class="sample-fill positive" style="width:18%"></span></div><span class="numeric">待填</span></div>
+                </div>
+              </div>
+              <figcaption class="chart-footnote">模板占位，不代表真实趋势。正式图必须注明：来源｜区间｜指标｜计算｜可比性。</figcaption>
+            </figure>
+
+            <figure class="chart-shell">
+              <div class="chart-toolbar"><span class="chart-title">示例：口径与缺口</span><span class="tag infer">研究边界</span></div>
+              <div class="chart-media">
+                <div class="table-scroll">
+                  <table class="tracker">
+                    <thead><tr><th>字段</th><th>当前口径</th><th>状态</th></tr></thead>
+                    <tbody>
+                      <tr><td>数据来源</td><td>[原始来源]</td><td>待核验</td></tr>
+                      <tr><td>时间区间</td><td>[起止日期]</td><td>待填</td></tr>
+                      <tr><td>可比性</td><td>[分类、样本和缺失说明]</td><td>数据不足</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <figcaption class="chart-footnote">表格用于精确核验；复杂口径不要塞进图例或悬浮提示。</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="full-report">
+        <div class="section-inner">
+          <div class="section-head">
+            <div><span class="section-index">03 / FULL TEXT</span><h2>保留完整论证与原始链接</h2></div>
+            <p class="section-desc">概览负责扫描，完整正文负责审计，两者必须来自同一版本。</p>
+          </div>
+          <details class="full-report">
+            <summary>展开完整报告</summary>
+            <article class="report-content">
+              <h2>1. 研究方法</h2>
+              <p>在这里写样本、口径、计算方法、财务数据可得日期和因果边界。</p>
+              <h2>2. 数据缺口</h2>
+              <p>无法获得的真实数据必须明确列出，不得估算后当成事实。</p>
+            </article>
+          </details>
+        </div>
+      </section>
+
+      <footer>
+        <div class="section-inner">
+          <span>本系统仅作投研观察，不构成投资建议。</span>
+          <span>数据与方法详见完整报告。</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    const mobileSection = document.getElementById("mobile-section");
+    mobileSection.addEventListener("change", (event) => {
+      document.querySelector(event.target.value)?.scrollIntoView({ behavior: "smooth" });
+    });
+
+    const links = [...document.querySelectorAll(".sidebar nav a")];
+    const sections = links.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (!visible) return;
+      links.forEach((link) => link.classList.toggle("active", link.getAttribute("href") === `#${visible.target.id}`));
+    }, { rootMargin: "-20% 0px -68% 0px", threshold: [0, .2, .5] });
+    sections.forEach((section) => observer.observe(section));
+  </script>
+</body>
+</html>

@@ -13,9 +13,19 @@ GitHub Pages：<https://tranfu-labs.github.io/report/>
 ## 仓库结构
 
 - `docs/research/`：可视化HTML、完整Markdown正文、政策编码说明和图表。
+- `DESIGN.md`：报告页面的视觉、UI、UX、图表和发布验收标准。
+- `docs/design/`：可复用设计变量CSS和新报告页面模板。
 - `data/research/derived/`：正文直接引用的派生表，不包含原始接口缓存。
 - `scripts/`：行情、公司结构、产业面板和因果压力测试脚本。
 - `.github/workflows/deploy-pages.yml`：GitHub Pages自动发布流程。
+
+## 设计系统
+
+- [报告设计标准](DESIGN.md)
+- [报告页面模板](https://tranfu-labs.github.io/report/docs/design/report-page-template.html)
+- [设计变量CSS](docs/design/report-design-tokens.css)
+
+新增报告时先复制页面模板，并按`DESIGN.md`中的图表口径、证据标签、响应式和发布验收清单检查。品牌颜色和基础尺寸统一从设计变量CSS读取，不在新页面中重复定义。
 
 ## 本地预览
 
