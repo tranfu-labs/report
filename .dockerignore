@@ -1,0 +1,11 @@
+.git
+.github
+.env*
+*.log
+.DS_Store
+README.md
+Dockerfile
+.dockerignore
+docker-compose*.yml
+compose.yml
+node_modules
